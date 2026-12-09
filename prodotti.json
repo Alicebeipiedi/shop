@@ -1,0 +1,76 @@
+{
+  "prodotti": [
+    {
+      "id": 1,
+      "titolo": "Sneakers Blu",
+      "categoria": "Scarpe",
+      "descrizione": "Sneakers dipinte a mano.",
+      "immagine": "images/prodotti/sneakers-blu.jpg",
+      "disponibile": true
+    },
+    {
+      "id": 2,
+      "titolo": "Felpa Galassia Blu",
+      "categoria": "Felpa",
+      "descrizione": "Felpa dipinta a mano, effetto galassia.",
+      "immagine": "images/prodotti/felpa-galassia-blu.jpg",
+      "disponibile": true
+    },
+    {
+      "id": 3,
+      "titolo": "Felpa Galassia Viola",
+      "categoria": "Felpa",
+      "descrizione": "Felpa dipinta a mano, effetto galassia.",
+      "immagine": "images/prodotti/felpa-galassia-viola.jpg",
+      "disponibile": true
+    },
+    {
+      "id": 4,
+      "titolo": "Felpa Cavalli",
+      "categoria": "Felpa",
+      "descrizione": "Girocollo dipinta a mano con paesaggio.",
+      "immagine": "images/prodotti/felpa-cavalli.jpg",
+      "disponibile": true
+    },
+    {
+      "id": 5,
+      "titolo": "Felpa Nera e Rossa",
+      "categoria": "Felpa",
+      "descrizione": "Felpa nera con disegno rosso dipinto a mano.",
+      "immagine": "images/prodotti/felpa-nera-rossa.jpg",
+      "disponibile": true
+    }
+  ],
+  "venduti": [
+    {
+      "id": 101,
+      "titolo": "Felpa Corallo",
+      "categoria": "Felpa",
+      "immagine": "images/placeholder.svg"
+    },
+    {
+      "id": 102,
+      "titolo": "Sneakers Onda",
+      "categoria": "Scarpe",
+      "immagine": "images/placeholder.svg"
+    },
+    {
+      "id": 103,
+      "titolo": "Zaino Tramonto",
+      "categoria": "Zaini",
+      "immagine": "images/placeholder.svg"
+    },
+    {
+      "id": 104,
+      "titolo": "Portafoglio Fiore",
+      "categoria": "Accessori",
+      "immagine": "images/placeholder.svg"
+    },
+    {
+      "id": 105,
+      "titolo": "Felpa Nebbia",
+      "categoria": "Felpa",
+      "immagine": "images/placeholder.svg"
+    }
+  ]
+}

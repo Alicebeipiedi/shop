@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alice Artemi – Felpe, scarpe, zaini e accessori su misura</title>
+  <meta name="description" content="Prodotti in vendita di Alice Artemi: felpe, scarpe, zaini e accessori personalizzati, progetti su misura e lavori già realizzati.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#chi-sono">Alice Artemi</a>
+  <nav id="indice" aria-label="Sezioni della pagina">
+    <a href="#chi-sono">Chi sono</a>
+    <a href="#catalogo">Prodotti in vendita</a>
+    <a href="#su-misura">Su misura</a>
+    <a href="#venduti">Consegnati</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+</header>
+
+<main>
+  <section id="chi-sono" class="hero">
+    <img src="images/artista.jpg" alt="Ritratto di Alice Artemi" width="150" height="150">
+    <div class="hero-text">
+      <h1>Alice Artemi</h1>
+      <p>Mi chiamo Alice Artemi e ho studiato all'Artistico.</p>
+      <p>Mi piacciono i piedi e anche Ruben, anche se penso che sia troppo per me.</p>
+    </div>
+  </section>
+
+  <section id="catalogo">
+    <div class="section-head">
+      <h2>Prodotti in vendita</h2>
+      <div class="arrows">
+        <button id="catalogo-prev" aria-label="Scorri a sinistra">←</button>
+        <button id="catalogo-next" aria-label="Scorri a destra">→</button>
+      </div>
+    </div>
+    <div id="catalogo-filtri" class="filters" role="group" aria-label="Filtra per categoria"></div>
+    <div id="catalogo-track" class="track" tabindex="0" aria-label="Prodotti in vendita"></div>
+    <p id="catalogo-msg" class="msg" role="status"></p>
+  </section>
+
+  <section id="su-misura" class="narrow">
+    <h2>Progetti su misura</h2>
+    <p>Hai un'idea per una felpa, un paio di scarpe, uno zaino o un accessorio tutto tuo? Scrivimi in direct su <a href="https://www.instagram.com/aliceartemicustom/" target="_blank" rel="noopener">Instagram</a>.</p>
+    <ol class="steps">
+      <li><strong>Scrivimi.</strong> Racconta cosa vuoi personalizzare, la tua idea, il budget e i tempi desiderati.</li>
+      <li><strong>Preventivo.</strong> Ti rispondo entro pochi giorni con una proposta e uno schizzo.</li>
+      <li><strong>Realizzazione.</strong> Dopo l'acconto inizio a lavorare e ti aggiorno con delle foto.</li>
+      <li><strong>Consegna.</strong> Saldo alla consegna, con spedizione assicurata.</li>
+    </ol>
+  </section>
+
+  <section id="venduti">
+    <div class="section-head">
+      <h2>Realizzati e consegnati</h2>
+      <div class="arrows">
+        <button id="venduti-prev" aria-label="Scorri a sinistra">←</button>
+        <button id="venduti-next" aria-label="Scorri a destra">→</button>
+      </div>
+    </div>
+    <div id="venduti-filtri" class="filters" role="group" aria-label="Filtra per categoria"></div>
+    <div id="venduti-track" class="track" tabindex="0" aria-label="Lavori realizzati e consegnati ai clienti"></div>
+    <p id="venduti-msg" class="msg" role="status"></p>
+  </section>
+
+  <section id="contatti" class="narrow">
+    <h2>Contatti</h2>
+    <p>Per informazioni, ordini e progetti su misura scrivimi in direct su Instagram.</p>
+    <p><a class="social" href="https://www.instagram.com/aliceartemicustom/" target="_blank" rel="noopener">@aliceartemicustom</a></p>
+  </section>
+</main>
+
+<footer><p>© <span id="anno"></span> Alice Artemi</p></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
